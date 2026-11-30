@@ -76,4 +76,4 @@ Onde cada requisito do [documento do professor](requisitos-av2-mobile.pdf) está
 | README | ✅ [README.md](../README.md) |
 | Diagrama de arquitetura | ✅ [ARQUITETURA.md](ARQUITETURA.md) |
 | Vídeo do app funcionando | ✅ Gravado pelo Levi e enviado com o trabalho |
-| Relatório de participação | ✅ [PARTICIPACAO.md](PARTICIPACAO.md) |
+| Relatório de participação | ✅ [PARTICIPACAO.md](PARTICIPACAO.md) e [Relatorio-de-participacao.docx](Relatorio-de-participacao.docx) |

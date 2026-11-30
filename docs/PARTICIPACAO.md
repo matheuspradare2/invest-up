@@ -13,3 +13,5 @@ Divisão de responsabilidades do grupo, seguindo as frentes sugeridas pelo profe
 ## Vídeo de apresentação
 
 Gravado pelo Levi, mostrando a tela do app e o sistema funcionando. Enviado ao professor junto com o trabalho.
+
+Versão detalhada, em Word: [Relatorio-de-participacao.docx](Relatorio-de-participacao.docx).

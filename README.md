@@ -57,7 +57,8 @@ celular (APK) ──HTTP/JSON──▶ backend Express ──SQL──▶ SQLite
 | [docs/API.md](docs/API.md) | Endpoints, parâmetros, exemplos de requisição e resposta |
 | [docs/ARQUITETURA.md](docs/ARQUITETURA.md) | Diagrama de arquitetura, modelo do banco e navegação |
 | [docs/DEPLOY.md](docs/DEPLOY.md) | Como o backend roda no servidor, atualização, chave de acesso, backup |
-| [docs/PARTICIPACAO.md](docs/PARTICIPACAO.md) | Relatório de participação do grupo |
+| [docs/PARTICIPACAO.md](docs/PARTICIPACAO.md) | Relatório de participação do grupo (resumo) |
+| [docs/Relatorio-de-participacao.docx](docs/Relatorio-de-participacao.docx) | Relatório de participação detalhado, em Word |
 | [docs/PRD.md](docs/PRD.md) | Especificação do produto |
 | [docs/referencia-stitch/](docs/referencia-stitch) | Protótipo visual e design system *Kinetic Obsidian* |
 | [docs/requisitos-av2-mobile.pdf](docs/requisitos-av2-mobile.pdf) | Documento da atividade |
