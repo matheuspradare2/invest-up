@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-error": "#690005", "tertiary-container": "#7fe5ff", "surface-variant": "#31353e", "surface-tint": "#00e38f", "surface-container-highest": "#31353e", "surface-container": "#1c2028", "outline": "#849588", "surface-bright": "#353942", "error": "#ffb4ab", "primary-fixed": "#53ffab", "surface-container-lowest": "#0a0e16", "secondary-fixed": "#e9ddff", "on-secondary": "#3c0091", "on-surface": "#dfe2ee", "error-container": "#93000a", "on-tertiary-fixed": "#001f26", "surface-container-high": "#262a33", "on-secondary-container": "#c4abff", "secondary-fixed-dim": "#d0bcff", "on-secondary-fixed-variant": "#5516be", "secondary-container": "#571bc1", "on-primary-fixed": "#002111", "inverse-on-surface": "#2c3039", "on-primary": "#003920", "background": "#0f131c", "primary-container": "#00f59b", "on-tertiary-fixed-variant": "#004e5c", "on-tertiary-container": "#006678", "on-error-container": "#ffdad6", "tertiary-fixed": "#acedff", "surface-dim": "#0f131c", "primary-fixed-dim": "#00e38f", "on-primary-container": "#006b41", "on-background": "#dfe2ee", "surface": "#0f131c", "on-tertiary": "#003640", "on-surface-variant": "#b9cbbd", "inverse-primary": "#006d42", "tertiary-fixed-dim": "#4cd7f6", "on-secondary-fixed": "#23005c", "tertiary": "#dff7ff", "outline-variant": "#3b4a3f", "surface-container-low": "#181c24", "inverse-surface": "#dfe2ee", "primary": "#cdffdc", "secondary": "#d0bcff", "on-primary-fixed-variant": "#005231" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "margin-desktop": "2.5rem", "space-xl": "2.5rem", "gutter-desktop": "1.5rem", "space-md": "1rem", "margin-tablet": "1.5rem", "margin": "1rem", "gutter": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "space-lg": "1.5rem" }, "fontFamily": { "body-lg": ["Inter"], "label-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "display-hero": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "body-md": ["Inter"], "label-md": ["Plus Jakarta Sans"], "title-lg": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "label-caps": ["Plus Jakarta Sans"], "display-hero-mobile": ["Plus Jakarta Sans"] }, "fontSize": { "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "display-hero": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.03em", "fontWeight": "700" }], "title-lg": ["18px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }], "label-caps": ["11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "800" }], "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.025em", "fontWeight": "800" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="Go back" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-variant transition-colors min-h-[44px] min-w-[44px]" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><img alt="Invest Up Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaadVuJTX6CyZJMkCbT6m0zQ8c-gbYIuBtEXB0Kjbn6RB-j30UK8I9E6yF-_S9mj70OXQ6LUxJvAX2LnYb8S1i1QwDfvulHypnV9472j5OBJr5utDs4GrGpYWVBHniwdbK9aXohACK5rESnAC34JdxaqwqsboYxDjib8bRzg-RuN7Gm_25kt6JAPxOS4868g5wV7rLM0tn1M0yrtPh8k0ECgGdicvVISa_9GecC-c"/><h1 class="font-title-lg text-title-lg text-on-surface tracking-tight truncate max-w-[140px] sm:max-w-none">Execute Trade</h1></div><div class="flex items-center gap-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2n3_DcSWQhn0FX0hdEE0LUoVDLmV_q8SRDI7_LV0QLVN3ghaVgSLWHSJN2J4w4L5L-ERZfjmOxtsaREOUpZHC47knIooAYg6A6WI5mBDeKZjfnM0puqSXQHT9Ye6gKsDjGm39K45Yvv-p-t5Aa-fPKTP99lCEIEB946um6sbeYtpgQElpWRgv1P_TymSYcgyf65fZFgf7TmAhAI5JyAgfZIVBo5ivvi-D0UNFnWk"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-safe bg-surface px-margin"><div class="flex flex-col w-full pb-8 space-y-4">
+<!-- Asset Quick Hero Card -->
+<div class="relative overflow-hidden rounded-lg bg-surface-container-high p-5 shadow-xl">
+<div class="absolute -right-8 -top-8 w-36 h-36 rounded-full bg-primary-container/10 blur-2xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col gap-3">
+<!-- Tag / Category Pill -->
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest text-primary text-label-md font-label-md tracking-wide">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">domain</span>
+          FII / REIT • Moderate Risk
+        </span>
+<button aria-label="Add to watchlist" class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:text-primary transition-colors" id="bookmark-btn">
+<span class="material-symbols-outlined text-[20px]" id="bookmark-icon">bookmark_border</span>
+</button>
+</div>
+<!-- Icon & Asset Ticker -->
+<div class="flex items-center gap-3.5 mt-1">
+<div class="w-14 h-14 rounded-DEFAULT bg-surface-container-lowest flex items-center justify-center text-primary-container shadow-inner flex-shrink-0">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">warehouse</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-md text-headline-md text-on-surface font-extrabold tracking-tight">KNRI11</h2>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container/40 text-secondary text-label-caps font-label-caps">B3 Listed</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Kinea Renda Imobiliária</p>
+</div>
+</div>
+<!-- Price & Movement -->
+<div class="flex items-baseline justify-between pt-2">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mb-0.5">Share Price</span>
+<div class="flex items-baseline gap-2">
+<span class="font-display-hero-mobile text-display-hero-mobile text-on-surface font-black tracking-tight">$158.40</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-primary-container/20 text-primary-container font-label-md text-label-md">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+              +1.2% today
+            </span>
+</div>
+</div>
+<!-- Sparkline Chart SVG -->
+<div class="w-24 h-10 flex items-end">
+<svg class="w-full h-full overflow-visible" viewbox="0 0 100 40">
+<defs>
+<lineargradient id="sparkline-grad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#00f59b" stop-opacity="0.4"></stop>
+<stop offset="100%" stop-color="#00f59b" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<path d="M 0 35 Q 20 32, 35 24 T 65 18 T 85 10 T 100 5 L 100 40 L 0 40 Z" fill="url(#sparkline-grad)"></path>
+<path d="M 0 35 Q 20 32, 35 24 T 65 18 T 85 10 T 100 5" fill="none" stroke="#00f59b" stroke-linecap="round" stroke-width="2.5"></path>
+<circle cx="100" cy="5" fill="#cdffdc" r="3"></circle>
+</svg>
+</div>
+</div>
+</div>
+</div>
+<!-- Micro Visual Asset Banner -->
+<div class="relative overflow-hidden rounded-lg bg-surface-container h-24 flex items-center justify-between px-4">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20 pointer-events-none" data-alt="High tech cinematic aerial view of modern logistics park with sleek glass warehouses at golden hour dusk, cool neon green accent lights highlighting clean architectural lines, premium architectural render." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNWdWc235AIMCL22rtg0jlJHvIvRzdyQgnWgBvF9P03NlV-P5G7pcegqpw3D0tEQzJeHeY8HeGZbGrBG1xe8OBPy0oNFUBCLBFCUsh9ZGlfEWdyz0rD8HLHD3Z2EQfApDcZJgvIGgpgA1kwlfh2e1bYnFAVBB5d5vg5f1g9jc52Ib-NwGKn4pwEOpPkh3xxUDnadWvEfDUnNLu9MzhdENeVYybKx4dWDiREw866qg"/>
+<div class="relative z-10">
+<p class="font-label-caps text-label-caps text-primary uppercase tracking-wider">Underlying Physical Real Estate</p>
+<p class="font-title-lg text-title-lg text-on-surface">18 Corporate Towers &amp; Logistics Hubs</p>
+</div>
+<span class="relative z-10 w-8 h-8 rounded-full bg-surface-container-high/90 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">apartment</span>
+</span>
+</div>
+<!-- 'What Does This Actually Mean?' Plain Language Explainer Card -->
+<div class="relative overflow-hidden rounded-lg bg-secondary-container p-5 text-on-secondary-container shadow-xl">
+<!-- Glow Orb -->
+<div class="absolute -top-12 -right-12 w-32 h-32 rounded-full bg-secondary-fixed/20 blur-xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-on-secondary-container/20 flex items-center justify-center text-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-secondary-fixed font-bold tracking-tight">What does this actually mean?</h3>
+</div>
+<div class="bg-surface-container-lowest/60 rounded-DEFAULT p-3.5 backdrop-blur-sm">
+<p class="font-body-md text-body-md text-secondary-fixed leading-relaxed">
+<strong class="text-white font-semibold">In plain English:</strong> You are purchasing a mini-fraction of 18 massive logistics depots &amp; towers leased to giants like Amazon. When corporate tenants pay monthly rent, that cash lands straight in your account as <strong class="text-primary-fixed font-semibold underline decoration-primary-fixed/40">tax-free monthly dividends</strong>.
+        </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-md text-label-md text-secondary-fixed-dim">Zero landlord headaches. 100% passive.</span>
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">verified</span>
+</div>
+</div>
+</div>
+<!-- Key Financial Indicators Section -->
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between px-1">
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Key Indicators</h3>
+<span class="font-label-md text-label-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">touch_app</span> Tap ℹ️ to decode
+      </span>
+</div>
+<!-- Indicator 1: Dividend Yield -->
+<div class="rounded-DEFAULT bg-surface-container-high p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="font-body-md text-body-md text-on-surface-variant font-medium">Dividend Yield (P/Y)</span>
+<button aria-label="Toggle Dividend Yield explanation" class="w-6 h-6 rounded-full bg-surface-container flex items-center justify-center text-tertiary-fixed-dim hover:bg-surface-bright" onclick="toggleTooltip('yield-tooltip')">
+<span class="material-symbols-outlined text-[16px]">info</span>
+</button>
+</div>
+<span class="font-headline-md text-headline-md text-primary font-extrabold">8.9% <span class="font-body-sm text-body-sm text-on-surface-variant font-normal">/yr</span></span>
+</div>
+<!-- Interactive Tooltip Drawer -->
+<div class="hidden rounded-DEFAULT bg-surface-container-lowest p-3 transition-all" id="yield-tooltip">
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong class="text-tertiary-fixed font-semibold">ℹ️ What is Yield?</strong> The total annual cash returned to you per dollar invested. At 8.9%, every $1,000 you hold pays out ~$89 yearly in cash distributions.
+        </p>
+</div>
+</div>
+<!-- Indicator 2: P/VP (Price to Book) -->
+<div class="rounded-DEFAULT bg-surface-container-high p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="font-body-md text-body-md text-on-surface-variant font-medium">P/VP (Price to Book)</span>
+<button aria-label="Toggle P/VP explanation" class="w-6 h-6 rounded-full bg-surface-container flex items-center justify-center text-tertiary-fixed-dim hover:bg-surface-bright" onclick="toggleTooltip('pvp-tooltip')">
+<span class="material-symbols-outlined text-[16px]">info</span>
+</button>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded-full bg-primary-container/20 text-primary-container font-label-caps text-label-caps">Discount</span>
+<span class="font-headline-md text-headline-md text-on-surface font-extrabold">0.94</span>
+</div>
+</div>
+<!-- Interactive Tooltip Drawer -->
+<div class="hidden rounded-DEFAULT bg-surface-container-lowest p-3 transition-all" id="pvp-tooltip">
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong class="text-primary-fixed font-semibold">ℹ️ Is it a good deal?</strong> A number below 1.00 means you are paying <em>less</em> than the concrete and land are physically appraised for! You are buying real bricks at a 6% discount.
+        </p>
+</div>
+</div>
+<!-- Indicator 3: Vacancy Rate -->
+<div class="rounded-DEFAULT bg-surface-container-high p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="font-body-md text-body-md text-on-surface-variant font-medium">Physical Vacancy</span>
+<button aria-label="Toggle Vacancy Rate explanation" class="w-6 h-6 rounded-full bg-surface-container flex items-center justify-center text-tertiary-fixed-dim hover:bg-surface-bright" onclick="toggleTooltip('vacancy-tooltip')">
+<span class="material-symbols-outlined text-[16px]">info</span>
+</button>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded-full bg-primary-container/20 text-primary-container font-label-caps text-label-caps">Low Risk</span>
+<span class="font-headline-md text-headline-md text-on-surface font-extrabold">3.2%</span>
+</div>
+</div>
+<div class="hidden rounded-DEFAULT bg-surface-container-lowest p-3 transition-all" id="vacancy-tooltip">
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong class="text-tertiary-fixed font-semibold">ℹ️ Vacancy Meaning:</strong> 96.8% of all square meters have paying corporate tenants inside right now. Ultra low vacancy guarantees consistent dividend cashflow.
+        </p>
+</div>
+</div>
+</div>
+<!-- Plain-English Risk vs Return Scale -->
+<div class="rounded-lg bg-surface-container-high p-4.5 flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[22px]" style="font-variation-settings: 'FILL' 1;">balance</span>
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">Risk vs. Return Meter</h4>
+</div>
+<span class="font-label-lg text-label-lg text-primary-fixed">Level 3 of 5 • Moderate</span>
+</div>
+<!-- Gauge Meter Visual -->
+<div class="flex items-center gap-1.5 w-full pt-1">
+<div class="h-2.5 flex-1 rounded-full bg-primary-container"></div>
+<div class="h-2.5 flex-1 rounded-full bg-primary-container"></div>
+<div class="h-2.5 flex-1 rounded-full bg-primary-container shadow-[0_0_12px_#00f59b]"></div>
+<div class="h-2.5 flex-1 rounded-full bg-surface-container-highest"></div>
+<div class="h-2.5 flex-1 rounded-full bg-surface-container-highest"></div>
+</div>
+<div class="rounded-DEFAULT bg-surface-container-lowest p-3 flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary-container text-[20px] flex-shrink-0 mt-0.5">shield</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<strong class="text-on-surface font-semibold">Defensive Income Anchor:</strong> Protected against wild swings because values are backed by physical land and multiannual inflation-adjusted commercial contracts.
+      </p>
+</div>
+</div>
+<!-- Interactive Monthly Dividend Calculator Simulator Card -->
+<div class="rounded-lg bg-surface-container-low p-4 flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-container text-[20px]">calculate</span>
+<h4 class="font-title-lg text-title-lg text-on-surface font-bold">Dividend Simulator</h4>
+</div>
+<span class="font-label-md text-label-md text-primary" id="shares-count-label">10 shares</span>
+</div>
+<!-- Slider Control -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between font-label-caps text-label-caps text-on-surface-variant">
+<span>1 share</span>
+<span>50 shares</span>
+<span>100 shares</span>
+</div>
+<input class="w-full h-2 rounded-lg bg-surface-container-highest accent-primary-container cursor-pointer" id="share-slider" max="100" min="1" oninput="updateCalculator(this.value)" type="range" value="10"/>
+</div>
+<!-- Calculated Outcome Tile -->
+<div class="rounded-DEFAULT bg-surface-container p-3 flex items-center justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Estimated Rent Payout</span>
+<p class="font-headline-md text-headline-md text-primary font-black" id="monthly-payout">$11.70 <span class="font-body-sm text-body-sm text-on-surface-variant font-normal">/ month</span></p>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Total Investment</span>
+<p class="font-title-lg text-title-lg text-on-surface font-bold" id="total-cost">$1,584.00</p>
+</div>
+</div>
+</div>
+<!-- Simulator Call To Action -->
+<div class="pt-2 flex flex-col gap-3">
+<button class="w-full py-4 px-6 rounded-full bg-primary-container text-on-primary-container font-label-lg text-label-lg font-extrabold flex items-center justify-center gap-2 active:scale-95 transition-all shadow-[0_0_24px_rgba(0,245,155,0.35)] hover:shadow-[0_0_32px_rgba(0,245,155,0.5)]" onclick="triggerPracticeTrade()">
+<span>Practice Buy in Simulator</span>
+<span class="text-[18px]">🎮</span>
+</button>
+<div class="flex items-center justify-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-caps text-label-caps text-on-surface-variant tracking-wider">Free paper trading mode • $10,000 demo cash</span>
+</div>
+</div>
+<!-- Regulatory Footer Note -->
+<div class="pt-2 text-center">
+<p class="font-body-sm text-body-sm text-on-surface-variant/70 leading-relaxed px-4">
+      Educational research tool. Not an offer, solicitation or financial recommendation. Past rental payments do not guarantee future yields.
+    </p>
+</div>
+</div>
+<script>
+  function toggleTooltip(id) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    if (el.classList.contains('hidden')) {
+      el.classList.remove('hidden');
+    } else {
+      el.classList.add('hidden');
+    }
+  }
+
+  function updateCalculator(shares) {
+    const sharePrice = 158.40;
+    const monthlyRatePerShare = 1.17; // ~$14.04 annual = 8.9% yield
+    
+    const countLabel = document.getElementById('shares-count-label');
+    const monthlyPayout = document.getElementById('monthly-payout');
+    const totalCost = document.getElementById('total-cost');
+
+    if (countLabel) countLabel.innerText = shares + (shares === '1' ? ' share' : ' shares');
+    if (monthlyPayout) monthlyPayout.innerHTML = '$' + (shares * monthlyRatePerShare).toFixed(2) + ' <span class="font-body-sm text-body-sm text-on-surface-variant font-normal">/ month</span>';
+    if (totalCost) totalCost.innerText = '$' + (shares * sharePrice).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+
+  const bookmarkBtn = document.getElementById('bookmark-btn');
+  const bookmarkIcon = document.getElementById('bookmark-icon');
+  if (bookmarkBtn && bookmarkIcon) {
+    bookmarkBtn.addEventListener('click', () => {
+      const isBookmarked = bookmarkIcon.innerText === 'bookmark';
+      bookmarkIcon.innerText = isBookmarked ? 'bookmark_border' : 'bookmark';
+      bookmarkIcon.style.fontVariationSettings = isBookmarked ? "'FILL' 0" : "'FILL' 1";
+      bookmarkBtn.classList.toggle('text-primary-container');
+    });
+  }
+
+  function triggerPracticeTrade() {
+    const btn = event.currentTarget;
+    const originalText = btn.innerHTML;
+    btn.innerHTML = '<span>Added to Practice Wallet! ✨</span>';
+    btn.classList.add('bg-primary');
+    setTimeout(() => {
+      btn.innerHTML = originalText;
+      btn.classList.remove('bg-primary');
+    }, 2200);
+  }
+</script><div class="mt-space-lg mb-space-sm text-center"><p class="font-body-sm text-body-sm text-on-surface-variant/60">Educational simulation only. Not financial advice.</p></div></main></body></html>

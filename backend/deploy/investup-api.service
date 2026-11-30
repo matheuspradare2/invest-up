@@ -1,0 +1,30 @@
+# Serviço do backend do Invest Up (Express + SQLite) num servidor Debian.
+# Instalado por deploy/instalar.sh em /etc/systemd/system/investup-api.service.
+[Unit]
+Description=Invest Up API (Express + SQLite)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=investup
+Group=investup
+WorkingDirectory=/opt/invest-up/backend
+Environment=NODE_ENV=production
+Environment=PORT=3333
+Environment=DB_PATH=/var/lib/investup/investup.db
+# Variáveis opcionais (ex.: API_KEY); o arquivo pode não existir
+EnvironmentFile=-/etc/investup/api.env
+ExecStart=__NODE__ src/server.js
+Restart=on-failure
+RestartSec=3
+
+# Endurecimento: o serviço só escreve na pasta do banco
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/investup
+
+[Install]
+WantedBy=multi-user.target

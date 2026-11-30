@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-error": "#690005", "tertiary-container": "#7fe5ff", "surface-variant": "#31353e", "surface-tint": "#00e38f", "surface-container-highest": "#31353e", "surface-container": "#1c2028", "outline": "#849588", "surface-bright": "#353942", "error": "#ffb4ab", "primary-fixed": "#53ffab", "surface-container-lowest": "#0a0e16", "secondary-fixed": "#e9ddff", "on-secondary": "#3c0091", "on-surface": "#dfe2ee", "error-container": "#93000a", "on-tertiary-fixed": "#001f26", "surface-container-high": "#262a33", "on-secondary-container": "#c4abff", "secondary-fixed-dim": "#d0bcff", "on-secondary-fixed-variant": "#5516be", "secondary-container": "#571bc1", "on-primary-fixed": "#002111", "inverse-on-surface": "#2c3039", "on-primary": "#003920", "background": "#0f131c", "primary-container": "#00f59b", "on-tertiary-fixed-variant": "#004e5c", "on-tertiary-container": "#006678", "on-error-container": "#ffdad6", "tertiary-fixed": "#acedff", "surface-dim": "#0f131c", "primary-fixed-dim": "#00e38f", "on-primary-container": "#006b41", "on-background": "#dfe2ee", "surface": "#0f131c", "on-tertiary": "#003640", "on-surface-variant": "#b9cbbd", "inverse-primary": "#006d42", "tertiary-fixed-dim": "#4cd7f6", "on-secondary-fixed": "#23005c", "tertiary": "#dff7ff", "outline-variant": "#3b4a3f", "surface-container-low": "#181c24", "inverse-surface": "#dfe2ee", "primary": "#cdffdc", "secondary": "#d0bcff", "on-primary-fixed-variant": "#005231" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "margin-desktop": "2.5rem", "space-xl": "2.5rem", "gutter-desktop": "1.5rem", "space-md": "1rem", "margin-tablet": "1.5rem", "margin": "1rem", "gutter": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "space-lg": "1.5rem" }, "fontFamily": { "body-lg": ["Inter"], "label-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "display-hero": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "body-md": ["Inter"], "label-md": ["Plus Jakarta Sans"], "title-lg": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "label-caps": ["Plus Jakarta Sans"], "display-hero-mobile": ["Plus Jakarta Sans"] }, "fontSize": { "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "display-hero": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.03em", "fontWeight": "700" }], "title-lg": ["18px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }], "label-caps": ["11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "800" }], "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.025em", "fontWeight": "800" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-xs"><img alt="Invest Up Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaadVuJTX6CyZJMkCbT6m0zQ8c-gbYIuBtEXB0Kjbn6RB-j30UK8I9E6yF-_S9mj70OXQ6LUxJvAX2LnYb8S1i1QwDfvulHypnV9472j5OBJr5utDs4GrGpYWVBHniwdbK9aXohACK5rESnAC34JdxaqwqsboYxDjib8bRzg-RuN7Gm_25kt6JAPxOS4868g5wV7rLM0tn1M0yrtPh8k0ECgGdicvVISa_9GecC-c"/><span class="font-label-lg text-label-lg tracking-tight text-on-surface hidden min-[360px]:inline">Invest Up</span></div><div class="flex items-center gap-space-xs"><div class="flex items-center gap-1 bg-surface-container-high px-2.5 py-1 rounded-full shadow-[0_0_12px_-2px_rgba(255,180,171,0.2)]"><span class="text-sm leading-none">🔥</span><span class="font-label-md text-label-md text-on-surface">5d</span></div><div class="flex items-center gap-1 bg-secondary-container/30 px-2.5 py-1 rounded-full shadow-[0_0_16px_-2px_rgba(139,92,246,0.32)]"><span class="text-sm leading-none text-secondary">⚡</span><span class="font-label-md text-label-md text-secondary-fixed">1,420 XP</span></div><button aria-label="User profile" class="flex items-center justify-center p-1 rounded-full hover:bg-surface-variant transition-colors min-h-[44px] min-w-[44px]"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2n3_DcSWQhn0FX0hdEE0LUoVDLmV_q8SRDI7_LV0QLVN3ghaVgSLWHSJN2J4w4L5L-ERZfjmOxtsaREOUpZHC47knIooAYg6A6WI5mBDeKZjfnM0puqSXQHT9Ye6gKsDjGm39K45Yvv-p-t5Aa-fPKTP99lCEIEB946um6sbeYtpgQElpWRgv1P_TymSYcgyf65fZFgf7TmAhAI5JyAgfZIVBo5ivvi-D0UNFnWk"/></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface px-margin"><div class="sr-only"><h1>Simulator</h1></div><div class="flex flex-col w-full gap-space-lg">
+<!-- Hero Virtual Balance Card -->
+<section class="relative overflow-hidden rounded-xl bg-surface-container-high p-space-lg shadow-2xl">
+<div class="absolute -right-16 -top-16 w-56 h-56 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -left-12 -bottom-12 w-48 h-48 bg-secondary-container/20 rounded-full blur-2xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col gap-space-md">
+<!-- Tag / Badge -->
+<div class="flex items-center justify-between">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest text-primary-container shadow-sm">
+<span class="text-xs">🎮</span>
+<span class="font-label-caps text-label-caps uppercase tracking-wider">Virtual Paper Sandbox • Zero Risk</span>
+</div>
+<span class="flex h-2 w-2 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary-container"></span>
+</span>
+</div>
+<!-- Main Balance Info -->
+<div class="flex flex-col gap-space-xs mt-1">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Simulated Net Worth</span>
+<div class="flex items-baseline gap-space-sm flex-wrap">
+<h2 class="font-display-hero-mobile text-display-hero-mobile text-on-surface font-extrabold tracking-tight" id="sandbox-balance">$12,450.00</h2>
+<div class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-primary-container/15 text-primary-container text-body-sm font-label-md">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+$950.00 (+8.27%)</span>
+</div>
+</div>
+</div>
+<!-- Interactive Mini Trendline Canvas & Cash Available Bar -->
+<div class="bg-surface-container-lowest/70 backdrop-blur-md rounded-DEFAULT p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between text-body-sm">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-base text-primary-fixed">payments</span>
+<span class="font-body-sm text-body-sm">Cash to Deploy:</span>
+</div>
+<span class="font-label-md text-label-md text-primary-container font-semibold" id="sandbox-cash">$2,550.00</span>
+</div>
+<!-- Glowing Trendline SVG -->
+<div class="w-full h-12 pt-1">
+<svg class="w-full h-full overflow-visible" fill="none" preserveaspectratio="none" viewbox="0 0 300 48">
+<defs>
+<lineargradient id="neonGlow" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#00f59b" stop-opacity="0.35"></stop>
+<stop offset="100%" stop-color="#00f59b" stop-opacity="0.0"></stop>
+</lineargradient>
+<filter height="150%" id="lineNeon" width="130%" x="-10%" y="-20%">
+<fedropshadow dx="0" dy="0" flood-color="#00f59b" flood-opacity="0.75" stddeviation="3"></fedropshadow>
+</filter>
+</defs>
+<path d="M0,38 Q40,42 70,30 T150,26 T210,14 T300,4 L300,48 L0,48 Z" fill="url(#neonGlow)"></path>
+<path d="M0,38 Q40,42 70,30 T150,26 T210,14 T300,4" filter="url(#lineNeon)" stroke="#00f59b" stroke-linecap="round" stroke-width="2.5"></path>
+<circle class="animate-pulse" cx="300" cy="4" fill="#cdffdc" r="4"></circle>
+</svg>
+</div>
+</div>
+<!-- CTA Row -->
+<div class="grid grid-cols-2 gap-space-sm pt-1">
+<button class="h-12 flex items-center justify-center gap-1.5 bg-primary-container text-on-primary-container rounded-full font-label-lg text-label-lg transition-transform active:scale-95 shadow-[0_0_20px_rgba(0,245,155,0.35)]" id="buy-asset-btn">
+<span class="material-symbols-outlined text-lg">add_circle</span>
+<span>+ Buy Virtual</span>
+</button>
+<button class="h-12 flex items-center justify-center gap-1.5 bg-surface-container text-on-surface rounded-full font-label-lg text-label-lg transition-all active:scale-95 hover:bg-surface-bright" id="reset-sandbox-btn">
+<span class="material-symbols-outlined text-lg">restart_alt</span>
+<span>Reset Sandbox</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Interactive Compound Interest Time Machine -->
+<section class="rounded-xl bg-surface-container p-space-lg flex flex-col gap-space-md shadow-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="p-2 rounded-lg bg-secondary-container/40 text-secondary-fixed">
+<span class="material-symbols-outlined text-xl">auto_mode</span>
+</span>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Compound Magic ✨</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Time travel your virtual wealth growth</p>
+</div>
+</div>
+<span class="font-label-caps text-label-caps px-2.5 py-1 rounded-full bg-secondary-container/50 text-secondary-fixed">8% YIELD</span>
+</div>
+<!-- Sliders Module -->
+<div class="flex flex-col gap-space-md bg-surface-container-low rounded-DEFAULT p-space-md">
+<!-- Monthly Contribution -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-body-sm">
+<span class="text-on-surface-variant">Monthly Virtual Deposit</span>
+<span class="font-label-lg text-label-lg text-primary-container" id="monthly-val-label">$200 / mo</span>
+</div>
+<input class="w-full accent-primary-container h-2 bg-surface-container-highest rounded-lg cursor-pointer" id="deposit-slider" max="1500" min="50" step="50" type="range" value="200"/>
+<div class="flex justify-between text-body-sm text-on-surface-variant/70 font-body-sm">
+<span>$50</span>
+<span>$750</span>
+<span>$1,500</span>
+</div>
+</div>
+<!-- Time Horizon -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-body-sm">
+<span class="text-on-surface-variant">Horizon (Time Machine)</span>
+<span class="font-label-lg text-label-lg text-secondary" id="horizon-val-label">10 Years</span>
+</div>
+<input class="w-full accent-secondary h-2 bg-surface-container-highest rounded-lg cursor-pointer" id="horizon-slider" max="30" min="1" step="1" type="range" value="10"/>
+<div class="flex justify-between text-body-sm text-on-surface-variant/70 font-body-sm">
+<span>1 yr</span>
+<span>15 yrs</span>
+<span>30 yrs</span>
+</div>
+</div>
+</div>
+<!-- Projected Outcome Card -->
+<div class="relative overflow-hidden rounded-DEFAULT bg-surface-container-lowest p-space-md flex flex-col gap-space-sm">
+<div class="flex justify-between items-end">
+<div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Projected Total Wealth</span>
+<p class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary-container" id="total-projected">$48,510</p>
+</div>
+<div class="text-right">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Base Deposits</span>
+<p class="font-title-lg text-title-lg text-on-surface" id="base-deposits">$24,000</p>
+</div>
+</div>
+<!-- Comparative Progress Fill Bar -->
+<div class="w-full bg-surface-container-high h-3 rounded-full overflow-hidden flex">
+<div class="bg-secondary transition-all duration-300" id="bar-deposits" style="width: 49.5%"></div>
+<div class="bg-primary-container transition-all duration-300" id="bar-interest" style="width: 50.5%"></div>
+</div>
+<div class="flex justify-between items-center text-body-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="text-on-surface-variant text-body-sm">Your Capital</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+<span class="text-primary-container font-label-md text-label-md" id="earned-interest">+$24,510 Free Growth</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Asset Allocation Breakdown -->
+<section class="rounded-xl bg-surface-container p-space-lg flex flex-col gap-space-md shadow-lg">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Asset Breakdown</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Optimal sandbox diversification</p>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-high px-2.5 py-1 rounded-full text-body-sm text-primary-container">
+<span class="material-symbols-outlined text-sm">pie_chart</span>
+<span class="font-label-md text-label-md">4 Classes</span>
+</div>
+</div>
+<!-- Visual Multi-segment Bar Indicator -->
+<div class="w-full h-3.5 rounded-full overflow-hidden flex bg-surface-container-lowest gap-0.5 p-0.5">
+<div class="bg-primary-container rounded-l-full" style="width: 45%;" title="ETFs 45%"></div>
+<div class="bg-tertiary-container" style="width: 30%;" title="Real Estate 30%"></div>
+<div class="bg-secondary" style="width: 15%;" title="Fixed Income 15%"></div>
+<div class="bg-error rounded-r-full" style="width: 10%;" title="Crypto 10%"></div>
+</div>
+<!-- Asset Class Chips Grid -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="flex items-center justify-between p-space-sm rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">ETFs &amp; Stocks</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">45%</p>
+</div>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">$5,602</span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-tertiary-container"></span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Real Estate</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">30%</p>
+</div>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">$3,735</span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Fixed Income</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">15%</p>
+</div>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">$1,867</span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-DEFAULT bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-error"></span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Crypto</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">10%</p>
+</div>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">$1,246</span>
+</div>
+</div>
+</section>
+<!-- Sandbox Holdings List -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-1">
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Current Virtual Positions</h3>
+<span class="font-label-md text-label-md text-on-surface-variant">3 Active</span>
+</div>
+<!-- Card 1: VOO -->
+<div class="group flex items-center justify-between p-space-md rounded-DEFAULT bg-surface-container hover:bg-surface-container-high transition-all active:scale-[0.99] cursor-pointer shadow-sm">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Stock market growth icon with green geometric upward financial chart nodes dark neon aesthetics" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOrFCMuG2XT2eAI2-7a54IyUF4XITCWvyEmKAC32kRrdpCaGHKV7qUhrz4ajMx7Hbb4bDxIo_CSzXvQmVwbN1k_z866GRmXlW2OTI6YPSz-slj17mgeN-_Mml8J01YIwhq0ic34Nqe0qrOCYlaJW7wXHLQvgDUO0Q_OJQJ6t4mz74OTVYd4ZwE30mvZDkOUXRtLWhV49EiYesX47sYcgQYvoBw-ZGt1iOJ8-nAlfA"/>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-bold truncate">VOO</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant text-body-sm font-label-md">12 shares</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">S&amp;P 500 ETF Trust</span>
+</div>
+</div>
+<div class="flex flex-col items-end flex-shrink-0">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">$5,602.00</span>
+<span class="inline-flex items-center gap-0.5 text-primary-container font-label-md text-label-md">
+<span class="material-symbols-outlined text-xs">arrow_upward</span>
+          +11.2%
+        </span>
+</div>
+</div>
+<!-- Card 2: HGLG11 -->
+<div class="group flex items-center justify-between p-space-md rounded-DEFAULT bg-surface-container hover:bg-surface-container-high transition-all active:scale-[0.99] cursor-pointer shadow-sm">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Modern logistics real estate warehouse hub glass architecture with teal backlighting dark mode style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOVDqz4PpOlSWOfyByWLbFX2GE2NkWUiLtt9RKGUq1i8TBmEbeCP3LyWcRzZ9wQYJc7gUPdPkpJ3sh8MtleQD4iZS1gpoFKuCmyhg7UV6TeLdcEWDmG8dFZAI0aacFrDVHj966URP4QjImY0xYQyrQrD8bztq_IFVa0NoiYioouCU4QCMQH8NRuEkVx7ZZHaKzedk4hHUsqXYd3z8tUVcuYqMQ0v38i1SychEqPu8"/>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-bold truncate">HGLG11</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant text-body-sm font-label-md">25 shares</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Logistics REIT</span>
+<span class="text-body-sm text-tertiary-fixed font-label-md">DIV: 9.2%</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end flex-shrink-0">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">$3,735.00</span>
+<span class="inline-flex items-center gap-0.5 text-primary-container font-label-md text-label-md">
+<span class="material-symbols-outlined text-xs">arrow_upward</span>
+          +6.4%
+        </span>
+</div>
+</div>
+<!-- Card 3: BTC -->
+<div class="group flex items-center justify-between p-space-md rounded-DEFAULT bg-surface-container hover:bg-surface-container-high transition-all active:scale-[0.99] cursor-pointer shadow-sm">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Futuristic cyber gold cryptocurrency coin token with glowing digital blockchain circuitry dark theme" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYUszu2hgGlxBIQZT6qA25fhUFKutE9R_oHTB_Fx4lLmfE65jDTLLb2YbNwRNLywa71LbeETsO0iedAMXB-VSDw75i5o-Y08qftJXwvpg5CZxoeMgoplKunOiX-dcKoG4_-AMGnDGxRRw6CWLPmgF989PmaLEiiyZ3syBNFY-Z_rsNZvcpBUJ1TelmRzOgQgqCzctjqPDeyBgoWBcv0kyovhtYoIfxrtreis3G1m8"/>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-bold truncate">BTC</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant text-body-sm font-label-md">0.035 BTC</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Bitcoin Virtual Node</span>
+</div>
+</div>
+<div class="flex flex-col items-end flex-shrink-0">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">$1,246.00</span>
+<span class="inline-flex items-center gap-0.5 text-primary-container font-label-md text-label-md">
+<span class="material-symbols-outlined text-xs">arrow_upward</span>
+          +14.8%
+        </span>
+</div>
+</div>
+</section>
+<!-- Educational Sandbox Notice Banner -->
+<div class="rounded-DEFAULT bg-surface-container-high/60 p-space-md flex items-start gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary-fixed mt-0.5">verified_user</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Delayed Quotes Sandbox</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Practice simulator using delayed market quotes. No real money or trades involved.</p>
+</div>
+</div>
+<!-- Interactive Buy / Reset Modal Micro-Interactions Script -->
+<script>
+    (function initSimulator() {
+      const depositSlider = document.getElementById('deposit-slider');
+      const horizonSlider = document.getElementById('horizon-slider');
+      const monthlyLabel = document.getElementById('monthly-val-label');
+      const horizonLabel = document.getElementById('horizon-val-label');
+      const totalProj = document.getElementById('total-projected');
+      const baseDep = document.getElementById('base-deposits');
+      const interestEarned = document.getElementById('earned-interest');
+      const barDeposits = document.getElementById('bar-deposits');
+      const barInterest = document.getElementById('bar-interest');
+
+      const buyBtn = document.getElementById('buy-asset-btn');
+      const resetBtn = document.getElementById('reset-sandbox-btn');
+      const balanceEl = document.getElementById('sandbox-balance');
+      const cashEl = document.getElementById('sandbox-cash');
+
+      function calculateCompound() {
+        const pMonthly = parseFloat(depositSlider.value);
+        const years = parseInt(horizonSlider.value, 10);
+        const rate = 0.08 / 12; // 8% annual
+        const months = years * 12;
+
+        monthlyLabel.textContent = '$' + pMonthly.toLocaleString() + ' / mo';
+        horizonLabel.textContent = years + (years === 1 ? ' Year' : ' Years');
+
+        // FV formula of annuity: PMT * (((1 + r)^n - 1) / r)
+        const total = pMonthly * ((Math.pow(1 + rate, months) - 1) / rate);
+        const principal = pMonthly * months;
+        const interest = Math.max(0, total - principal);
+
+        totalProj.textContent = '$' + Math.round(total).toLocaleString();
+        baseDep.textContent = '$' + Math.round(principal).toLocaleString();
+        interestEarned.textContent = '+$' + Math.round(interest).toLocaleString() + ' Free Growth';
+
+        const depPercent = Math.min(100, Math.max(5, (principal / total) * 100));
+        const intPercent = 100 - depPercent;
+
+        barDeposits.style.width = depPercent + '%';
+        barInterest.style.width = intPercent + '%';
+      }
+
+      depositSlider.addEventListener('input', calculateCompound);
+      horizonSlider.addEventListener('input', calculateCompound);
+
+      // Buy Asset Simulated Micro-interaction
+      buyBtn.addEventListener('click', () => {
+        let currentCash = parseFloat(cashEl.textContent.replace(/[^0-9.-]+/g,""));
+        let currentBal = parseFloat(balanceEl.textContent.replace(/[^0-9.-]+/g,""));
+
+        if (currentCash >= 250) {
+          currentCash -= 250;
+          currentBal += 250;
+          cashEl.textContent = '$' + currentCash.toLocaleString('en-US', { minimumFractionDigits: 2 });
+          balanceEl.textContent = '$' + currentBal.toLocaleString('en-US', { minimumFractionDigits: 2 });
+          
+          buyBtn.classList.add('scale-95');
+          setTimeout(() => buyBtn.classList.remove('scale-95'), 150);
+        }
+      });
+
+      // Reset Sandbox Micro-interaction
+      resetBtn.addEventListener('click', () => {
+        balanceEl.textContent = '$12,450.00';
+        cashEl.textContent = '$2,550.00';
+        depositSlider.value = 200;
+        horizonSlider.value = 10;
+        calculateCompound();
+      });
+
+      calculateCompound();
+    })();
+  </script>
+</div><div class="mt-space-lg mb-space-sm text-center"><p class="font-body-sm text-body-sm text-on-surface-variant/60">Educational simulation only. Not financial advice.</p></div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/85 backdrop-blur-xl shadow-[0_-4px_24px_rgba(0,0,0,0.4)]" data-active-classes="text-primary-container"><div class="max-w-md mx-auto flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-2 py-1 text-on-surface-variant hover:text-on-surface transition-transform active:scale-95" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-md text-label-md mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-2 py-1 text-on-surface-variant hover:text-on-surface transition-transform active:scale-95" data-path="learn" href="#"><span class="material-symbols-outlined text-[24px]">school</span><span class="font-label-md text-label-md mt-0.5">Learn</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-2 py-1 transition-transform active:scale-95 text-primary-container" data-path="simulator" href="#"><span class="material-symbols-outlined text-[24px]">candlestick_chart</span><span class="font-label-md text-label-md mt-0.5">Simulator</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-2 py-1 text-on-surface-variant hover:text-on-surface transition-transform active:scale-95" data-path="community" href="#"><span class="material-symbols-outlined text-[24px]">military_tech</span><span class="font-label-md text-label-md mt-0.5">Community</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-2 py-1 text-on-surface-variant hover:text-on-surface transition-transform active:scale-95" data-path="profile" href="#"><span class="material-symbols-outlined text-[24px]">person</span><span class="font-label-md text-label-md mt-0.5">Profile</span></a></div></nav></body></html>

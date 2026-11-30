@@ -1,0 +1,74 @@
+# Gera o APK do Invest Up nos servidores do GitHub (sem conta na Expo nem Android Studio).
+# Como usar: aba Actions › "APK Android" › "Run workflow". O .apk fica em "Artifacts" no fim do build.
+# Ao criar uma tag v* (ex.: v1.0.0), o APK também é publicado em "Releases".
+name: APK Android
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write # publicar o APK em Releases
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: invest-up
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: invest-up/package-lock.json
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v6
+
+      - name: Conferir os secrets
+        run: |
+          test -n "$EXPO_PUBLIC_API_URL" || { echo "Falta o secret EXPO_PUBLIC_API_URL"; exit 1; }
+          test -n "$EXPO_PUBLIC_API_KEY" || { echo "Falta o secret EXPO_PUBLIC_API_KEY"; exit 1; }
+        env:
+          EXPO_PUBLIC_API_URL: ${{ secrets.EXPO_PUBLIC_API_URL }}
+          EXPO_PUBLIC_API_KEY: ${{ secrets.EXPO_PUBLIC_API_KEY }}
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Gerar o projeto Android nativo
+        run: npx expo prebuild --platform android --no-install
+        env:
+          CI: 1
+
+      - name: Compilar o APK (release)
+        run: ./gradlew assembleRelease --no-daemon
+        working-directory: invest-up/android
+        env:
+          NODE_ENV: production
+          # Endereço do servidor e chave de acesso ficam em Settings › Secrets and variables › Actions
+          EXPO_PUBLIC_API_URL: ${{ secrets.EXPO_PUBLIC_API_URL }}
+          EXPO_PUBLIC_API_KEY: ${{ secrets.EXPO_PUBLIC_API_KEY }}
+
+      - name: Renomear o APK
+        run: cp android/app/build/outputs/apk/release/app-release.apk invest-up.apk
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: invest-up-apk
+          path: invest-up/invest-up.apk
+          retention-days: 30
+
+      - name: Publicar em Releases (só em tags)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v3
+        with:
+          files: invest-up/invest-up.apk
